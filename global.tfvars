@@ -119,5 +119,14 @@ repositories = {
     topics              = ["web", "astro", "static-site", "aws", "cloudfront"]
     visibility          = "private"
     code_owners         = ["kloudwiz", "developers", "devops", "wizreviewer"]
+  },
+
+  "battery-island" = {
+    description         = "A floating battery monitor for macOS that shows per-cell voltages, temperature, health and charge state. Swift and SwiftUI, one file, no dependencies."
+    has_dev_environment = false
+    environments        = []
+    topics              = ["macos", "swift", "swiftui", "iokit", "battery", "menu-bar"]
+    visibility          = "public"
+    code_owners         = ["kloudwiz", "developers", "devops", "wizreviewer"]
   }
 }
