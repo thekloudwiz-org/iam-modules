@@ -46,5 +46,6 @@ resource "github_team_membership" "all" {
 
   team_id  = length(github_team.all) > 0 ? github_team.all[0].id : ""
   username = each.key
-  role     = "member"
+  # Org admins maintain the team, matching how the other teams treat them.
+  role = each.value == "admin" ? "maintainer" : "member"
 }
