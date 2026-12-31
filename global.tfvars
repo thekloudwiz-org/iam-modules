@@ -137,5 +137,14 @@ repositories = {
     topics              = []
     visibility          = "private"
     code_owners         = ["kloudwiz", "developers", "devops", "wizreviewer"]
+  },
+
+  "wateros" = {
+    description         = "Operations management platform"
+    has_dev_environment = false
+    environments        = []
+    topics              = []
+    visibility          = "private"
+    code_owners         = ["kloudwiz", "developers", "devops", "wizreviewer"]
   }
 }
