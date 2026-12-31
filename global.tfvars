@@ -128,5 +128,14 @@ repositories = {
     topics              = ["macos", "swift", "swiftui", "iokit", "battery", "menu-bar"]
     visibility          = "public"
     code_owners         = ["kloudwiz", "developers", "devops", "wizreviewer"]
+  },
+
+  "ndamiah" = {
+    description         = "Operations platform"
+    has_dev_environment = false
+    environments        = []
+    topics              = []
+    visibility          = "private"
+    code_owners         = ["kloudwiz", "developers", "devops", "wizreviewer"]
   }
 }
